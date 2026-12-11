@@ -57,6 +57,7 @@ Engenheiro de software formado pela **PUCPR** e especializando em **Inteligênci
 | Projeto | O que é | Stack |
 |---|---|---|
 | [**Classificação de gestos do mouse**](https://github.com/cesarpachecowillian/classificacao-gestos-mouse) | Dataset próprio de gestos coletados com uma ferramenta que escrevi; 1NN-DTW e MiniROCKET chegam a 98% no teste | Python, aeon, scikit-learn |
+| [**Mineração de processos em assistência técnica**](https://github.com/cesarpachecowillian/mineracao-processos-assistencia-tecnica) | Análise de 1.000 chamados mostrando que o atraso vem de fila por capacidade, com simulação de realocação de técnicos | PM4Py, pandas, Graphviz |
 | [**Big Data com PySpark**](https://github.com/cesarpachecowillian/pyspark-covid-bovespa) | Consultas com RDD e Spark SQL sobre milhões de registros de exames de COVID-19 e do histórico da BOVESPA | PySpark, Spark SQL, Matplotlib |
 | [**Desempenho escolar: EDA e pipeline**](https://github.com/cesarpachecowillian/student-performance-eda) | Análise exploratória completa com hipóteses testadas e pipeline de pré-processamento pronto para modelagem | pandas, seaborn, scikit-learn |
 | [**Classificadores clássicos**](https://github.com/cesarpachecowillian/ml-classificadores-classicos) | Comparação de KNN, árvores, Naive Bayes, MLP, SVM e ensembles com validação cruzada e holdout | scikit-learn |
